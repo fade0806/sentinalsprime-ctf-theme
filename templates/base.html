@@ -3,43 +3,43 @@
 <head>
   <title>
     {%- if request.path == "/" -%}
-      SentinalsPrime
+      NUST CTF
     {%- elif request.path == "/challenges" -%}
-      Challenges | SentinalsPrime
+      Challenges | NUST CTF
     {%- elif request.path == "/scoreboard" -%}
-      Scoreboard | SentinalsPrime
+      Scoreboard | NUST CTF
     {%- elif request.path == "/users" -%}
-      Users | SentinalsPrime
+      Users | NUST CTF
     {%- elif request.path.startswith("/users/") -%}
-      User Profile | SentinalsPrime
+      User Profile | NUST CTF
     {%- elif request.path == "/teams" -%}
-      Teams | SentinalsPrime
+      Teams | NUST CTF
     {%- elif request.path.startswith("/teams/") -%}
-      Team Profile | SentinalsPrime
+      Team Profile | NUST CTF
     {%- elif request.path == "/profile" -%}
-      Profile | SentinalsPrime
+      Profile | NUST CTF
     {%- elif request.path == "/settings" -%}
-      Settings | SentinalsPrime
+      Settings | NUST CTF
     {%- elif request.path == "/notifications" -%}
-      Notifications | SentinalsPrime
+      Notifications | NUST CTF
     {%- elif request.path == "/login" -%}
-      Login | SentinalsPrime
+      Login | NUST CTF
     {%- elif request.path == "/register" -%}
-      Register | SentinalsPrime
+      Register | NUST CTF
     {%- elif request.path.startswith("/reset_password") -%}
-      Reset Password | SentinalsPrime
+      Reset Password | NUST CTF
     {%- elif request.path.startswith("/confirm") -%}
-      Confirm Account | SentinalsPrime
+      Confirm Account | NUST CTF
     {%- elif request.path.startswith("/page/") -%}
-      {{ title | default("Page") }} | SentinalsPrime
+      {{ title | default("Page") }} | NUST CTF
     {%- else -%}
-      SentinalsPrime
+      NUST CTF
     {%- endif -%}
   </title>
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#050505">
+  <meta name="theme-color" content="#071526">
 
   <link rel="icon" type="image/svg+xml"
         href="{{ url_for('views.themes', theme='sentinalsprime', path='img/favicon.svg') }}?v=final1">
@@ -134,10 +134,10 @@
   <footer class="sp-footer">
     <div class="sp-footer-brand">
       <span class="sp-footer-dot"></span>
-      <strong>POWERED BY SENTINALSPRIME</strong>
+      <strong>HOSTED BY SENTINALSPRIME</strong>
       <span class="sp-footer-dot"></span>
     </div>
-    <p>NUST MCS INFORMATION SECURITY &copy; <span id="sp-year"></span></p>
+    <p>Military College of Signals · National University of Sciences and Technology</p>
   </footer>
 
   {% include "components/notifications.html" %}
@@ -150,7 +150,8 @@
   {{ Configs.theme_footer }}
 
   <script>
-    document.getElementById("sp-year").textContent = new Date().getFullYear();
+    var year = document.getElementById("sp-year");
+    if (year) year.textContent = new Date().getFullYear();
   </script>
 </body>
 </html>

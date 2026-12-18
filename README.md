@@ -16,6 +16,6 @@ yarn build
 Restart CTFd, then choose **sentinalsprime** in Admin → Config → Theme.
 
 ## Notes
-- Pure SentinalsPrime styling (no Arachnid overlays).
+- Institutional styling: SentinalsPrime hosts, Military College of Signals (NUST) is the college. Navy ground, NUST blue actions, gold rule, MCS crimson mark.
 - All navigation, auth, scoreboard, challenges, and profile routes use standard CTFd `url_for` endpoints.
 - After pulling updates, re-run `yarn install` (if package.json changed) and `yarn build`.
