@@ -9,8 +9,8 @@
 
     <div class="sp-auth-heading">
       <i class="fas fa-shield-alt sp-shield-icon"></i>
-      <h1>Sign <span>in</span></h1>
-      <p>SentinalsPrime · MCS NUST</p>
+      <h1>Node <span>Access</span></h1>
+      <p>Awaiting Credentials</p>
     </div>
 
     {% include "components/errors.html" %}
@@ -23,23 +23,23 @@
       <form method="post" accept-charset="utf-8" class="sp-auth-form">
         <div class="sp-input-wrap">
           <i class="fas fa-user"></i>
-          {{ form.name(class="sp-input", value=name, autocomplete="username email", placeholder="Username or email") }}
+          {{ form.name(class="sp-input", value=name, autocomplete="username email", placeholder="OPERATIVE ID (USERNAME)") }}
         </div>
         <div class="sp-input-wrap">
           <i class="fas fa-lock"></i>
-          {{ form.password(class="sp-input", value=password, autocomplete="current-password", placeholder="Password") }}
+          {{ form.password(class="sp-input", value=password, autocomplete="current-password", placeholder="ACCESS PHRASE (PASSWORD)") }}
         </div>
         <button class="sp-submit" type="submit">
-          <span>Sign in</span>
+          <i class="fas fa-terminal"></i><span>ESTABLISH UPLINK</span>
         </button>
         {{ form.nonce() }}
       </form>
     {% endwith %}
 
     <div class="sp-auth-links">
-      <a href="{{ url_for('auth.reset_password') }}">Forgot password</a>
+      <a href="{{ url_for('auth.reset_password') }}">[ FORGOT PASSWORD? ]</a>
       {% if registration_visible() %}
-      <div><span>New here?</span> <a class="sp-request-access" href="{{ url_for('auth.register') }}">Create an account</a></div>
+      <div><span>NO CLEARANCE?</span> <a class="sp-request-access" href="{{ url_for('auth.register') }}">REQUEST ACCESS</a></div>
       {% endif %}
     </div>
   </div>

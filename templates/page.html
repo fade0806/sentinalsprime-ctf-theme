@@ -3,27 +3,30 @@
 {% block content %}
 {% if request.path == "/" %}
 <section class="sp-hero">
-  <div class="sp-directive"><span></span>Military College of Signals<span></span></div>
-  <h1>NUST <em>CTF</em></h1>
+  <span class="sp-hud sp-hud-tl"></span><span class="sp-hud sp-hud-tr"></span>
+  <span class="sp-hud sp-hud-bl"></span><span class="sp-hud sp-hud-br"></span>
+
+  <div class="sp-directive"><span></span>DIRECTIVE: CAPTURE THE FLAG<span></span></div>
+  <h1>DEFEND <em>THE CORE.</em></h1>
   <p class="sp-hero-copy">
-    A competition for students of the Military College of Signals,
-    National University of Sciences & Technology.
+    &gt; DIRECTIVE ALPHA: ASSESS, EXPLOIT, AND OVERRIDE.<br>
+    &gt; NUST MCS INFOSEC // AUTHORIZING TACTICAL CYBER WARFARE.<br>
+    &gt; BREACH THE PERIMETER. ESCALATE PRIVILEGES. CAPTURE THE FLAG.
   </p>
-  <p class="sp-hero-host">Hosted by SentinalsPrime</p>
 
   <div class="sp-hero-actions">
     {% if authed() %}
-      <a class="sp-action-primary" href="{{ url_for('challenges.listing') }}"><span>Enter the competition</span></a>
+      <a class="sp-action-primary" href="{{ url_for('challenges.listing') }}"><i class="fas fa-crosshairs"></i><span>INITIALIZE COMBAT SIM</span></a>
     {% else %}
-      <a class="sp-action-primary" href="{{ url_for('auth.login') }}"><span>Sign in</span></a>
+      <a class="sp-action-primary" href="{{ url_for('auth.login') }}"><i class="fas fa-crosshairs"></i><span>INITIALIZE COMBAT SIM</span></a>
     {% endif %}
-    <a class="sp-action-secondary" href="{{ url_for('challenges.listing') }}"><span>Challenges</span></a>
+    <a class="sp-action-secondary" href="{{ url_for('challenges.listing') }}"><i class="fas fa-terminal"></i><span>ACCESS DASHBOARD</span></a>
   </div>
 
   <div class="sp-feature-grid">
-    <article class="sp-feature-card"><i class="fas fa-university"></i><h3>The college</h3><p>Held under the Military College of Signals, the signals and cybersecurity campus of NUST.</p><b></b></article>
-    <article class="sp-feature-card"><i class="fas fa-flag"></i><h3>The competition</h3><p>Challenges, a public scoreboard, and team standings. Solve cleanly. Rank on the board.</p><b></b></article>
-    <article class="sp-feature-card"><i class="fas fa-users"></i><h3>The host</h3><p>SentinalsPrime runs the platform, the challenges, and the infrastructure for this event.</p><b></b></article>
+    <article class="sp-feature-card"><i class="fas fa-microchip"></i><h3>EXPLOITATION MATRIX</h3><p>Weaponize vulnerabilities. Override security protocols. Gain administrative access to hostile systems.</p><b></b></article>
+    <article class="sp-feature-card"><i class="fas fa-shield-halved"></i><h3>DEFENSIVE GRID</h3><p>Fortify the perimeter. Analyze incoming threats. Neutralize adversary presence in the network.</p><b></b></article>
+    <article class="sp-feature-card"><i class="fas fa-terminal"></i><h3>DECRYPTION OPS</h3><p>Break cryptographic algorithms. Reverse engineer rogue binaries. Uncover hidden intelligence.</p><b></b></article>
   </div>
 </section>
 {% else %}
